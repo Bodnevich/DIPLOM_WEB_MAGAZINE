@@ -1,10 +1,14 @@
 package ru.skypro.homework.dto;
 
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 @Data
-public class Login {
+public class LoginRequest {
 
+    @NotBlank
     private String username;
+
+    @NotBlank
     private String password;
 }
